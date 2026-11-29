@@ -355,10 +355,10 @@
       "format": "clash-classic",
       "count": 215,
       "removed_process_rules": 0,
-      "source_sha256": "436e0e0ca7527d25e930aca97c804b8e78d657305f94fb98985937e95ca43097",
+      "source_sha256": "43413d3ba0b6b81de1a0ffbccd9ae538536101023189b162fa5426895f29a438",
       "file": "34-OtherAI.list",
       "policy": "✨ 其他 AI",
-      "sha256": "46099d7e21cba8786fd2ccb6e8b1d96ed258d9d67b5f381c011e7134040ebe9c"
+      "sha256": "7c01b6682f34d4b3ec9b4632574c2b8d4f7b9932b2d8b8c26857014376ce2c26"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/AppleServices.yaml",
