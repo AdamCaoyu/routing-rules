@@ -225,10 +225,10 @@
       "format": "clash-domain",
       "count": 224,
       "removed_process_rules": 0,
-      "source_sha256": "2da23ea7980af64b9506d2b769dd576508381dda1c2ccbc598e41724de4a925c",
+      "source_sha256": "a116bc6b8b5dfbab333cd3b4eb7156b4c86883faf43d8a1d81c7652b5ddafef8",
       "file": "21-disney.list",
       "policy": "📺 Disney",
-      "sha256": "155e4516f78b47e43364273693b4cc2b299f3eb7907d2227dd98d50b65f563e4"
+      "sha256": "5caadc493db56bb3adfccee1c09b59e21b69d7f0df9f71b01c3ad6cd7004b7bb"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/clash/NetflixExtra.yaml",
@@ -353,12 +353,12 @@
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/OtherAI.yaml",
       "format": "clash-classic",
-      "count": 223,
+      "count": 225,
       "removed_process_rules": 0,
-      "source_sha256": "551939f4d1cfec202fbbf34508350116ef8eea031ae0434d797121da7769a6b8",
+      "source_sha256": "aa3226880dc1ec5d141a500935a74b9f773d33d7fbc8247c673a5fb05fdb4014",
       "file": "34-OtherAI.list",
       "policy": "✨ 其他 AI",
-      "sha256": "0eab01c764da6b28f00e140c55c9c4a10fa45208dfc8c51ab2a2ae32995cec8e"
+      "sha256": "044d33c52738dc0d70dbf60bc2ed693fd187692cf2855ea5382d8e317a30cfd8"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/AppleServices.yaml",
@@ -463,12 +463,12 @@
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/GitHubIPs.yaml",
       "format": "clash-classic",
-      "count": 131,
+      "count": 151,
       "removed_process_rules": 0,
-      "source_sha256": "fbab705675950f41e098c7f227b5c6f0be6f037ceaf02aaed49da4dd6058647e",
+      "source_sha256": "55439f360d8bbd4dfe73eeddc47a3a97214cbfd8ef3b9bbf7093e3dcf704305c",
       "file": "45-GitHubIPs.list",
       "policy": "📘 GitHub",
-      "sha256": "79349dba46af67ad9984a2f0b966f029c16f4ec139486bc762083735d099cf36"
+      "sha256": "dc87e2a953b82ccc6694956291cb47fd9d10920c72d2649a20a6bb52450979e6"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/AmazonServices.yaml",
