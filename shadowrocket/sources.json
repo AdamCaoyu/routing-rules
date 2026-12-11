@@ -225,10 +225,10 @@
       "format": "clash-domain",
       "count": 224,
       "removed_process_rules": 0,
-      "source_sha256": "a116bc6b8b5dfbab333cd3b4eb7156b4c86883faf43d8a1d81c7652b5ddafef8",
+      "source_sha256": "228d84391d452cf7a245b600eeef6927934159316bb13995ddfc451b748e8827",
       "file": "21-disney.list",
       "policy": "📺 Disney",
-      "sha256": "5caadc493db56bb3adfccee1c09b59e21b69d7f0df9f71b01c3ad6cd7004b7bb"
+      "sha256": "7eee508ee40110b4336280b8ce36725035653361848d12de39e3f592094a7456"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/clash/NetflixExtra.yaml",
@@ -355,10 +355,10 @@
       "format": "clash-classic",
       "count": 225,
       "removed_process_rules": 0,
-      "source_sha256": "aa3226880dc1ec5d141a500935a74b9f773d33d7fbc8247c673a5fb05fdb4014",
+      "source_sha256": "6d6d46de345a1977bdc91b830c17d1ff30eb2aa736e0deec5b3c396d90f8c0b9",
       "file": "34-OtherAI.list",
       "policy": "✨ 其他 AI",
-      "sha256": "044d33c52738dc0d70dbf60bc2ed693fd187692cf2855ea5382d8e317a30cfd8"
+      "sha256": "d228c789aee512dfa4516fcddd17ff0acedf3db344fc179e1f92ea8b063fd791"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/AppleServices.yaml",
@@ -463,12 +463,12 @@
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/GitHubIPs.yaml",
       "format": "clash-classic",
-      "count": 151,
+      "count": 155,
       "removed_process_rules": 0,
-      "source_sha256": "55439f360d8bbd4dfe73eeddc47a3a97214cbfd8ef3b9bbf7093e3dcf704305c",
+      "source_sha256": "11aa4b0a7be6fb3419c1c3f289a5de628764a442141286f235914bf99fbb0ada",
       "file": "45-GitHubIPs.list",
       "policy": "📘 GitHub",
-      "sha256": "dc87e2a953b82ccc6694956291cb47fd9d10920c72d2649a20a6bb52450979e6"
+      "sha256": "3361cfc9ad5ffc6c6731b057d0105f11aeca14898654c5e78b5824e4c6472f31"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/AmazonServices.yaml",
