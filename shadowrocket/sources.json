@@ -283,12 +283,12 @@
     {
       "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.yaml",
       "format": "clash-domain",
-      "count": 50,
+      "count": 57,
       "removed_process_rules": 0,
-      "source_sha256": "68f5782cdf07b791f8bdae332d8df0cc359a2fe17171e6a4022934708b66303a",
+      "source_sha256": "0acb822a8475f1fdab9d183570c58a7c32e69104c61bcf18242053d0ffa59620",
       "file": "27-google-gemini.list",
       "policy": "🔎 Google",
-      "sha256": "a5d6726f89abc51186dee31c5c15c0e72e52cb7e286b656400a9d84a392639fa"
+      "sha256": "11555915df6f7ec7ee4fb3086e270b4f982f25bd90c983604444f6e1b67f1258"
     },
     {
       "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google_No_Resolve.yaml",
@@ -353,12 +353,12 @@
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/OtherAI.yaml",
       "format": "clash-classic",
-      "count": 225,
+      "count": 233,
       "removed_process_rules": 0,
-      "source_sha256": "6d6d46de345a1977bdc91b830c17d1ff30eb2aa736e0deec5b3c396d90f8c0b9",
+      "source_sha256": "e76a85dce8f2ba71a51ff39c4c8ce10efb0216ce77db00c49a7778c82f83da0a",
       "file": "34-OtherAI.list",
       "policy": "✨ 其他 AI",
-      "sha256": "d228c789aee512dfa4516fcddd17ff0acedf3db344fc179e1f92ea8b063fd791"
+      "sha256": "acaef2b90a2207e3b410cc30315366c325de956d56febab68b020dcdf8a20f73"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/AppleServices.yaml",
