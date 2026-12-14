@@ -225,10 +225,10 @@
       "format": "clash-domain",
       "count": 224,
       "removed_process_rules": 0,
-      "source_sha256": "992da26f20b1ea13627a935316bf30938a4361a098244b4fe645d6789690b6e6",
+      "source_sha256": "2da23ea7980af64b9506d2b769dd576508381dda1c2ccbc598e41724de4a925c",
       "file": "21-disney.list",
       "policy": "📺 Disney",
-      "sha256": "2635517b252e3c6c9456d0b2329012d26458a070768af69760a5728aad8229ba"
+      "sha256": "155e4516f78b47e43364273693b4cc2b299f3eb7907d2227dd98d50b65f563e4"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/clash/NetflixExtra.yaml",
@@ -355,10 +355,10 @@
       "format": "clash-classic",
       "count": 233,
       "removed_process_rules": 0,
-      "source_sha256": "aeb5306ae13c138da5556d6583cbc61cc8ad22bd762c9efc4013e02d478a1d30",
+      "source_sha256": "1bd422f0cbdb85896a919dd458d8b162731d363f102675264e0224c34930068c",
       "file": "34-OtherAI.list",
       "policy": "✨ 其他 AI",
-      "sha256": "4ee346d348130bc38eadb18d756c65bd938e95eadc94c3237738e24f55415e22"
+      "sha256": "4c09eee7f3fd80168189a0aad6d03a8cc0ad7ee76c20a521392421961df4ef03"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/AppleServices.yaml",
