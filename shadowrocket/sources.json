@@ -225,10 +225,10 @@
       "format": "clash-domain",
       "count": 224,
       "removed_process_rules": 0,
-      "source_sha256": "2da23ea7980af64b9506d2b769dd576508381dda1c2ccbc598e41724de4a925c",
+      "source_sha256": "8931d356f6fdd841a74cbc0bd19f32c1b8a2e97f27ab0e5dc2116b84d9c519d2",
       "file": "21-disney.list",
       "policy": "📺 Disney",
-      "sha256": "155e4516f78b47e43364273693b4cc2b299f3eb7907d2227dd98d50b65f563e4"
+      "sha256": "27e83fdc9d8e511a721f3ea477c32ba7d829eefc23c1028e52eba10c8608c836"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/clash/NetflixExtra.yaml",
@@ -283,12 +283,12 @@
     {
       "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.yaml",
       "format": "clash-domain",
-      "count": 57,
+      "count": 58,
       "removed_process_rules": 0,
-      "source_sha256": "0acb822a8475f1fdab9d183570c58a7c32e69104c61bcf18242053d0ffa59620",
+      "source_sha256": "e6704007ca4e867797f5059789633461867a4dacbee02044976a5695d9108eed",
       "file": "27-google-gemini.list",
       "policy": "🔎 Google",
-      "sha256": "11555915df6f7ec7ee4fb3086e270b4f982f25bd90c983604444f6e1b67f1258"
+      "sha256": "1cd58af149e7968c2bec506fc08e1c9c422dd109bfd1934e0ee380384b40e4cb"
     },
     {
       "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google_No_Resolve.yaml",
@@ -353,12 +353,12 @@
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/OtherAI.yaml",
       "format": "clash-classic",
-      "count": 233,
+      "count": 235,
       "removed_process_rules": 0,
-      "source_sha256": "1bd422f0cbdb85896a919dd458d8b162731d363f102675264e0224c34930068c",
+      "source_sha256": "6d8a3bded767cafce0832813d49f8f73157cbdcbc4d0b8c942b6851e8aa1d450",
       "file": "34-OtherAI.list",
       "policy": "✨ 其他 AI",
-      "sha256": "4c09eee7f3fd80168189a0aad6d03a8cc0ad7ee76c20a521392421961df4ef03"
+      "sha256": "32ff13cb9cf0c6bd704a4612c6a27e648eb2b26558073d8212b0a51e810e7995"
     },
     {
       "source": "https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/AppleServices.yaml",
