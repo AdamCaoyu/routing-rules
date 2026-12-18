@@ -1,5 +1,6 @@
 # Converted for Shadowrocket; Source: https://raw.githubusercontent.com/AdamCaoyu/routing-rules/refs/heads/main/rules/filtered/GitHubIPs.yaml
 # Attribution: blackmatrix7/ios_rule_script; see sources.json and repository licenses.
+IP-CIDR,4.149.56.144/28,no-resolve
 IP-CIDR,4.149.173.80/28,no-resolve
 IP-CIDR,4.158.254.48/28,no-resolve
 IP-CIDR,4.159.108.160/28,no-resolve
@@ -127,6 +128,7 @@ IP-CIDR,57.166.80.144/28,no-resolve
 IP-CIDR,74.158.248.0/28,no-resolve
 IP-CIDR,74.161.57.176/28,no-resolve
 IP-CIDR,74.161.79.192/28,no-resolve
+IP-CIDR,134.33.86.160/28,no-resolve
 IP-CIDR,134.112.42.64/28,no-resolve
 IP-CIDR,134.112.58.144/28,no-resolve
 IP-CIDR,134.112.58.160/28,no-resolve
